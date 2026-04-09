@@ -1,11 +1,11 @@
-from smolagents import CodeAgent, InferenceClientModel, VisitWebpageTool
+from smolagents import CodeAgent, InferenceClientModel, DuckDuckGoSearchTool
 from dotenv import load_dotenv
 
 load_dotenv()
 
 def main():
     agent = CodeAgent(
-        tools=[VisitWebpageTool()],
+        tools=[DuckDuckGoSearchTool()],
         model=InferenceClientModel(),
         additional_authorized_imports=["requests", "markdownify"],
         executor_type="e2b",
